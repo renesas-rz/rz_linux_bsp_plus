@@ -385,12 +385,46 @@ This step explains how to build Linux environment with Renesas RZ Linux BSP Plus
 6.  Initialize build environment
 
     Run an environment setup script as follows.
+    
+    === "RZ/G2L"
 
-    ```bash
-    cd ${WORK}
-    TEMPLATECONF=${PWD}/meta-renesas/meta-rz-distro/conf/templates/bsp-plus-conf/ source poky/oe-init-build-env build
-    ```
-    {: .dollar }
+        ```bash
+        cd ${WORK}
+        TEMPLATECONF=${PWD}/meta-renesas/meta-rz-distro/conf/templates/rz-bsp-plus-conf/ source poky/oe-init-build-env build
+        ```
+        {: .dollar }
+
+    === "RZ/G2LC"
+
+        ```bash
+        cd ${WORK}
+        TEMPLATECONF=${PWD}/meta-renesas/meta-rz-distro/conf/templates/rz-bsp-plus-conf/ source poky/oe-init-build-env build
+        ```
+        {: .dollar }
+
+    === "RZ/G2UL"
+
+        ```bash
+        cd ${WORK}
+        TEMPLATECONF=${PWD}/meta-renesas/meta-rz-distro/conf/templates/rz-bsp-plus-conf/ source poky/oe-init-build-env build
+        ```
+        {: .dollar }
+
+    === "RZ/G3S"
+
+        ```bash
+        cd ${WORK}
+        TEMPLATECONF=${PWD}/meta-renesas/meta-rz-distro/conf/templates/rz-bsp-plus-conf/ source poky/oe-init-build-env build
+        ```
+        {: .dollar }
+
+    === "RZ/G3L, RZ/G3SE"
+
+        ```bash
+        cd ${WORK}
+        TEMPLATECONF=${PWD}/meta-renesas/meta-rz-distro/conf/templates/bsp-plus-conf/ source poky/oe-init-build-env build
+        ```
+        {: .dollar }
 
 7.  Add layers
 

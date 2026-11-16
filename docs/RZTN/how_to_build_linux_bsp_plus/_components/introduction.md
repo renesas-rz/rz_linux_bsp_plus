@@ -59,6 +59,3 @@ This page explains how to build Linux BSP Plus source code.
         Both Realtime Linux Kernel and Non-Realtime Linux Kernel images are available.
 
         - **[RZ/T2N Pre-built images](https://www.renesas.com/document/swo/rzt2n-pre-built-images){target=_blank}**
-
-        **The pre-built Linux images may occasionally fail to boot due to an issue in the USB2 PHY driver.**  
-        **A fix is already available in the source code. If this issue affects your evaluation, please rebuild the image with the fix applied by following the build procedure below.**  
