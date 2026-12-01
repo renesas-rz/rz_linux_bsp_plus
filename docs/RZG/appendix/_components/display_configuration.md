@@ -19,4 +19,4 @@ To switch/enable/disable these, please modify in device tree `r9a08g046l48-smarc
 !!! note
     The RZ/G3L-EVKit requires the appropriate display connector sub-board to support the desired display interface.
 
-    For more details, please see the "Display Interfaces" section described in [RZ/G3L SMARC Module Board Manual](https://www.renesas.com/document/mat/rzg3l-smarc-module-board-evaluation-board-manual){: target=_blank }.
+    For more details, please see the "Display Interfaces" section described in [RZ/G3L SMARC Module Board Manual](https://www.renesas.com/document/mah/rzg3l-smarc-module-board-evaluation-board-manual){: target=_blank }.
