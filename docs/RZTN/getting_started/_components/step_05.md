@@ -348,32 +348,61 @@ Connect the board to the programing PC by using the USB serial cable.
 
 ### 4. Download Flash Programmer to RAM
 
-Flash Programmer is a small program that is downloaded into internal RAM inside the target device to assist in programming the boot loader into Flash memory.
-
-Turn on the power of the board. The messages below are shown on the terminal.
-
-``` console
- SCI Download mode (Normal SCI boot)
-```
-
-Send an image of `#!bash Flash Programmer` using the terminal software after the message **please send !** is shown.
-
-`#!bash Flash Programmer` image file is:
 
 === "RZ/T2H"
+    Flash Programmer is a small program that is downloaded into internal RAM inside the target device to assist in programming the boot loader into Flash memory.
+
+    Turn on the power of the board. The messages below are shown on the terminal.
+
+    ``` console
+    SCI Download mode (Normal SCI boot)
+    ```
+
+    Send an image of `#!bash Flash Programmer` using the terminal software after the message **please send !** is shown.
+
+    `#!bash Flash Programmer` image file is:
 
     * `#!bash HDR NM` (firstly send)
     * `#!bash Flash_Programmer_SCIF_CR52_RZT2H_EVK.mot` (secondary send)
 
 === "RZ/N2H"
+    Flash Programmer is a small program that is downloaded into internal RAM inside the target device to assist in programming the boot loader into Flash memory.
+
+    Turn on the power of the board. The messages below are shown on the terminal.
+
+    ``` console
+    SCI Download mode (Normal SCI boot)
+    ```
+
+    Send an image of `#!bash Flash Programmer` using the terminal software after the message **please send !** is shown.
+
+    `#!bash Flash Programmer` image file is:
+
 
     * `#!bash HDR NM` (firstly send)
     * `#!bash Flash_Programmer_SCIF_CR52_RZT2H_EVK.mot` (secondary send)
 
 === "RZ/T2N"
+    Flash Programmer is a small program that is downloaded into internal RAM inside the target device to assist in programming the boot loader into Flash memory.
+
+    Turn on the power of the board. The messages below are shown on the terminal.
+
+    ``` console
+    SCI Download mode (Normal SCI boot)
+    ```
+
+    Send an image of `#!bash Flash Programmer` using the terminal software after the message **please send !** is shown.
+
+    `#!bash Flash Programmer` image file is:
 
     * `#!bash HDR NM` (firstly send)
     * `#!bash Flash_Programmer_SCIF_CR52_RZT2N_EVK.mot` (secondary send)
+
+    !!! note
+        If you need the Flash Programmer source code, please download and use it from the link below.
+        Also, please refer to the documentation included in this file for instructions on how to use Flash Writer and information on supported commands.
+
+        [RZ MPU Flash Programmer Source Code](https://www.renesas.com/document/sws/rz-mpu-flash-programmer-v120)
 
 
 Below is a sample procedure with **TeraTerm**.

@@ -348,7 +348,3 @@ This step explains how to build Linux environment with Renesas RZ Linux BSP Plus
 
         !!! note
             Refer to the [RZ/T2N Group DDR Design Contents](https://www.renesas.com/document/bdf/rzt2n-group-ddr-design-contents) available on the Renesas website. Follow the accompanying guide to generate an ECC-enabled DDR memory initialization parameter file, and integrate the generated file into the build environment.
-
-        !!! note
-            If you need the Flash Programmer source code, please download and use it from the link below.  
-            [RZ MPU Flash Programmer Source Code](https://www.renesas.com/document/sws/rz-mpu-flash-programmer-v120)
