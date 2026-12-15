@@ -400,7 +400,7 @@ Connect the board to the programing PC by using the USB serial cable.
 
     !!! note
         If you need the Flash Programmer source code, please download and use it from the link below.
-        Also, please refer to the documentation included in this file for instructions on how to use Flash Writer and information on supported commands.
+        Also, please refer to the documentation included in this file for instructions on how to use Flash Programmer and information on supported commands.
 
         [RZ MPU Flash Programmer Source Code](https://www.renesas.com/document/sws/rz-mpu-flash-programmer-v120)
 
